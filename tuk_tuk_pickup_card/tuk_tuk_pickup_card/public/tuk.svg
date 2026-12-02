@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 18 265 142"><g stroke="#203f36" stroke-linecap="round" stroke-linejoin="round">
+<!-- wheel rims, rear axle and suspension -->
+<path d="M61 121l150 3 49-12" fill="none" stroke-width="9"/>
+<g stroke-width="7" fill="#283f37"><circle cx="65" cy="129" r="21"/><circle cx="253" cy="129" r="21"/></g>
+<g fill="#f8deb0" stroke-width="3"><circle cx="65" cy="129" r="13"/><circle cx="253" cy="129" r="13"/></g>
+<g fill="#839283" stroke-width="2"><circle cx="65" cy="129" r="6"/><circle cx="253" cy="129" r="6"/></g>
+<path d="M28 52l4 55 13 9 45 1 15 12h88l15-12 9-47-10-19z" fill="#e8a32c" stroke-width="4"/>
+<path d="M39 53l4 35 106 2 10-36z" fill="#fff0c9" stroke-width="3"/>
+<path d="M46 84h93l-1 9H56z" fill="#53695a" stroke-width="2"/>
+<path d="M80 49l2 38M135 49l-4 39" fill="none" stroke-width="5"/>
+<path d="M43 91l100 3-3 15H46z" fill="#f8c45b" stroke-width="2"/>
+<path d="M49 100h81M49 104h74" stroke="#cd8826" stroke-width="2"/>
+<path d="M30 46q3-15 23-18 64-8 126-4l24 4q11 1 17 17l-12 4-177 4z" fill="#274a40" stroke-width="4"/>
+<path d="M40 40q83-14 161-8" fill="none" stroke="#677864" stroke-width="3"/>
+<path d="M30 48q98-8 187-5l2 6q-97-2-188 7z" fill="#f5c36c" stroke-width="2.5"/>
+<path d="M151 51l-7 65 32 1 7-18 26-1 1-15-11-32z" fill="#ffdf96" stroke-width="3"/>
+<path d="M150 54l-5 56h22l3-16 15-1-4-10-21-2-1-28z" fill="#284639" stroke-width="3"/>
+<path d="M186 51l18 2 19 31-23-2z" fill="#d6e4cc" stroke-width="3"/>
+<path d="M198 55l7 22" fill="none" stroke="#fff7d6" stroke-width="3"/>
+<path d="M210 51q7-1 12 11l16 32 13 8-2 10-41-4 7-22-14-35z" fill="#edb446" stroke-width="3"/>
+<path d="M211 94l15 1 4 9-19-1z" fill="#275647" stroke-width="2"/>
+<path d="M237 95l10 2 3 6-10-1z" fill="#fffadc" stroke-width="2"/>
+<path d="M238 107l13 22" fill="none" stroke-width="6"/>
+<path d="M31 114l9-3q15-22 39-9 12 6 16 20l-6 1q-9-20-24-20-14 0-24 15l-10 1zM224 119q12-24 36-15 12 4 16 16l-5 2q-16-22-40-2z" fill="#e3a13b" stroke-width="3"/>
+<path d="M101 124h90" stroke="#f8d27c" stroke-width="4"/>
+<path d="M33 91l8 1 1 8h-8z" fill="#c36a40" stroke-width="2"/>
+</g></svg>

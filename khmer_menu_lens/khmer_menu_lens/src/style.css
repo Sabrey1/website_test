@@ -1,0 +1,22 @@
+﻿:root{font:16px/1.55 "Segoe UI","Khmer UI",sans-serif;color:#183f32;background:#f9f6ea}*{box-sizing:border-box}body{margin:0}header,main,footer{width:min(1150px,90%);margin:auto}header,footer,.sectionhead,.actions,.row{display:flex;align-items:center;justify-content:space-between;gap:1rem}header{padding:24px 0;border-bottom:1px solid #bac3ac}.brand,h1,h2,h3,footer>span:first-child{font-family:Georgia,serif}.brand{display:flex;align-items:center;gap:11px;font-size:1.5rem;font-weight:bold}.mark{display:grid;place-items:center;background:#194b37;color:#fff5d8;border-radius:9px;width:39px;height:39px;font:700 1.25rem Georgia}.mark{font-size:0}.mark:after{content:'ក';font:700 1.4rem "Khmer UI",sans-serif}small b{color:#ba5738;margin:0 6px}.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:6%;align-items:center;padding:65px 0}.eyebrow,.tickethead,.stamp{font-weight:700;font-size:.77rem;letter-spacing:.16em}.eyebrow{color:#965039}.eyebrow:before{content:'';display:inline-block;width:29px;border-top:2px solid;margin-right:10px;vertical-align:middle}h1{font-size:clamp(3.3rem,6.5vw,6rem);letter-spacing:-.059em;line-height:1.01;margin:24px 0}em{color:#a64e32}.lead{color:#526155;font-size:1.12rem;max-width:370px}.actions{justify-content:flex-start;flex-wrap:wrap;margin-top:30px}button{cursor:pointer;border:1.5px solid #204d39;color:white;background:#204d39;border-radius:7px;min-height:48px;padding:10px 20px;font:600 1rem inherit;font-family:inherit;font-size:1rem;font-weight:600}.outline{color:#204d39;background:transparent}button:hover{box-shadow:0 2px 7px #244d3933}button:focus-visible{outline:3px solid #a95130;outline-offset:3px}.art{position:relative;display:grid;place-items:center;min-height:395px;border-radius:16px;background-color:#dfe6ce;background-image:repeating-linear-gradient(45deg,transparent 0 16px,#73865c13 16px 17px),repeating-linear-gradient(-45deg,transparent 0 16px,#73865c13 16px 17px);overflow:hidden}.ticket{width:73%;background:#fff9df;text-align:center;padding:20px 18px;color:#36563b;transform:rotate(-6deg);outline:1px solid #78906d;outline-offset:-9px;box-shadow:5px 8px 0 #7d8a663b}.tickethead{font-size:.66rem}.ticket strong{display:block;font:700 2.2rem/1.7 "Khmer UI",sans-serif}.menutitle{font-family:Georgia,serif;font-size:.86rem;border-bottom:3px double #81926a;padding-bottom:12px}.line{display:flex;align-items:baseline;gap:5px;margin:15px 0;font-size:.84rem}.line i{flex:1;border-bottom:1px dotted}.ornament{color:#ad643f}.stamp{position:absolute;right:4%;bottom:6%;width:87px;height:87px;display:grid;align-content:center;text-align:center;border:4px double #a85539;background:#f6e8ce;color:#9e4c36;border-radius:50%;font-size:.54rem;line-height:1.1;transform:rotate(13deg)}.stamp b{font-size:1.25rem}.result{border-top:1px solid #bec6b1;padding:26px 0 45px}.row,article{background:#fffdf5;padding:18px;border:1px solid #d2d5c4;border-radius:7px;margin-bottom:8px}.result img{max-width:100%;max-height:65vh}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:12px;margin-top:22px}h3{font-size:1.5rem;margin:8px 0}footer{border-top:1px solid #bac3ac;padding:20px 0;color:#566956;font-size:.9rem}@media(max-width:760px){.hero{grid-template-columns:1fr;padding:28px 0;gap:32px}.art{min-height:315px}.ticket{max-width:320px}.brand{font-size:1.15rem}header small{font-size:.75rem}.actions{gap:9px}.actions button{padding:10px 14px}.sectionhead{align-items:center}h2{font-size:1.35rem}}
+.cards article { display: flex; flex-direction: column; padding: 0; overflow: hidden; }
+.english-section, .khmer-section { padding: 1rem 1.15rem; }
+.english-section { flex: 1; }
+.language-label { display: block; font-size: .875rem; font-weight: 650; color: #526155; }
+.english-section p { margin: .4rem 0 0; }
+.khmer-section { border-top: 1px solid #c8d0bb; background: #edf1e3; }
+.khmer-section p { margin: .45rem 0; font-size: 1.25rem; line-height: 1.75; }
+html:lang(km) h1 { font-family:"Khmer UI",sans-serif; font-size:clamp(2.3rem,4.4vw,4.6rem); letter-spacing:normal; line-height:1.65; }
+html:lang(km) h1 em { font-style:normal; }
+@media(max-width:480px){header{flex-wrap:wrap;gap:10px}}
+.language-select {
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid #aab9a5;
+  border-radius: 8px;
+  background-color: #fffdf5;
+  color: #204d39;
+  font: inherit;
+  cursor: pointer;
+}
+.language-select:focus-visible { outline: 3px solid #a95130; outline-offset: 3px; }

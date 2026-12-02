@@ -1,0 +1,4 @@
+﻿<script setup>
+defineProps(['name'])
+const paths={temple:'M2 20h20M4 17h16M5 16V9l2-4 2 4v7m1 0V7l2-6 2 6v9m1 0V9l2-4 2 4v7M3 20v-3h18v3',pin:'M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',clock:'M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v7l4 2',wallet:'M20 8V4L4 6v14h17V8H4m17 4h-6v4h6',compass:'M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0Zm-6-5-2 7-7 3 3-7Z',food:'M4 2v6q3 4 6 0V2M7 2v19m12 0V2q-6 5-5 11h5',market:'m3 9 2-6h14l2 6q-2 4-5 1-4 3-8 0-3 3-5-1Zm2 3v9h14v-9M9 21v-6h6v6',leaf:'M3 19C2 6 12 6 21 3c0 12-5 19-16 15m-2 4L16 9',camera:'M2 7h5l2-3h6l2 3h5v13H2ZM16 13a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z',route:'M7 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm2 0h7a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h7m6 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z'}
+</script><template><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path :d="paths[name]"/></svg></template>
